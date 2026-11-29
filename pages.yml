@@ -1,0 +1,137 @@
+media:
+  input: images
+  output: /images
+content:
+  - name: sitio
+    label: Contenido del sitio
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - name: site
+        label: Ajustes generales
+        type: object
+        fields:
+          - { name: whatsapp, label: "WhatsApp (código de país + número, sin + ni espacios)", type: string }
+          - { name: instagram, label: "Instagram (sin @, opcional)", type: string }
+      - name: images
+        label: Fotos
+        type: object
+        fields:
+          - { name: hero, label: Foto principal, type: image }
+          - { name: stages, label: "Fotos de las 3 etapas (en orden)", type: image, list: true }
+          - { name: gallery, label: Galería, type: image, list: true }
+      - name: workshops
+        label: Próximos talleres
+        type: object
+        list: true
+        fields:
+          - { name: date, label: Fecha, type: date }
+          - { name: time, label: Horario, type: string }
+          - { name: place, label: Lugar, type: string }
+          - { name: map_url, label: Enlace de mapa (opcional), type: string }
+          - { name: spots, label: Lugares disponibles, type: string }
+          - { name: price, label: Precio, type: string }
+          - { name: note_es, label: Nota (ES), type: string }
+          - { name: note_en, label: Note (EN), type: string }
+      - name: es
+        label: Textos en español
+        type: object
+        fields: &textos
+          - { name: seo_title, label: Título de la pestaña, type: string }
+          - { name: brand, label: Nombre arriba a la izquierda, type: string }
+          - { name: nav_cta, label: Botón del menú, type: string }
+          - name: hero
+            label: Portada
+            type: object
+            fields:
+              - { name: eyebrow, type: string }
+              - { name: title, type: string }
+              - { name: subtitle, type: text }
+              - { name: cta, type: string }
+              - { name: facts, type: string, list: true }
+          - name: intro
+            label: Introducción
+            type: object
+            fields:
+              - { name: eyebrow, type: string }
+              - { name: title, type: string }
+              - { name: text, label: "Texto (línea en blanco = nuevo párrafo)", type: text }
+          - name: stages
+            label: Las 3 etapas
+            type: object
+            fields:
+              - { name: eyebrow, type: string }
+              - { name: title, type: string }
+              - { name: lead, type: text }
+              - name: items
+                type: object
+                list: true
+                fields:
+                  - { name: title, type: string }
+                  - { name: lead, type: string }
+                  - { name: text, type: text }
+                  - { name: points, type: string, list: true }
+          - name: agenda
+            label: Programa
+            type: object
+            fields:
+              - { name: eyebrow, type: string }
+              - { name: title, type: string }
+              - name: items
+                type: object
+                list: true
+                fields:
+                  - { name: time, type: string }
+                  - { name: title, type: string }
+          - name: includes
+            label: Qué incluye
+            type: object
+            fields:
+              - { name: title, type: string }
+              - { name: items, type: string, list: true }
+          - name: bring
+            label: Qué traer
+            type: object
+            fields:
+              - { name: title, type: string }
+              - { name: items, type: string, list: true }
+          - name: workshops
+            label: Sección de fechas
+            type: object
+            fields:
+              - { name: eyebrow, type: string }
+              - { name: title, type: string }
+              - { name: intro, type: text }
+              - { name: spots, type: string }
+              - { name: book, type: string }
+              - { name: empty, type: string }
+          - name: faq
+            label: Preguntas frecuentes
+            type: object
+            fields:
+              - { name: title, type: string }
+              - name: items
+                type: object
+                list: true
+                fields:
+                  - { name: q, type: string }
+                  - { name: a, type: text }
+          - name: final
+            label: Cierre
+            type: object
+            fields:
+              - { name: title, type: string }
+              - { name: text, type: text }
+              - { name: cta, type: string }
+          - name: whatsapp
+            label: "Mensajes de WhatsApp ({date} y {place} se reemplazan solos)"
+            type: object
+            fields:
+              - { name: generic, type: text }
+              - { name: workshop, type: text }
+          - { name: footer, label: Pie de página, type: string }
+      - name: en
+        label: English texts
+        type: object
+        fields: *textos
