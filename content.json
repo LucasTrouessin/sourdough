@@ -1,38 +1,16 @@
 {
   "site": {
-    "whatsapp": "33688009911",
-    "instagram": ""
-  },
-  "images": {
-    "hero": "images/hero.jpg",
-    "stages": [
-      "images/etapa1.jpg",
-      "images/etapa2.jpg",
-      "images/etapa3.jpg"
-    ],
-    "gallery": [],
-    "about": "images/about.jpg"
+    "whatsapp": "33688009911"
   },
   "workshops": [
     {
-      "date": "2027-01-17",
+      "date": "2026-12-17",
       "time": "10:00 – 13:00",
-      "place": "Ciudad de México · Roma Norte",
-      "map_url": "",
+      "place": "Antigua · Guatemala",
       "spots": "6",
       "price": "$1,200 MXN",
       "note_es": "Incluye pan y masa madre para llevar.",
       "note_en": "Includes a loaf and starter to take home."
-    },
-    {
-      "date": "2027-02-07",
-      "time": "10:00 – 13:00",
-      "place": "Ciudad de México · Coyoacán",
-      "map_url": "",
-      "spots": "6",
-      "price": "$1,200 MXN",
-      "note_es": "",
-      "note_en": ""
     }
   ],
   "es": {
@@ -94,6 +72,25 @@
         }
       ]
     },
+    "about": {
+      "eyebrow": "Sobre mí",
+      "title": "Hola, soy [tu nombre]",
+      "text": "Aquí cuentas tu historia: cómo empezaste con la masa madre, qué te apasiona del pan y por qué te gusta compartirlo.\n\nHornear en casa cambió mi forma de cocinar. Quiero que tú también salgas del taller con confianza y con ganas de volver a amasar."
+    },
+    "testimonials": {
+      "eyebrow": "Opiniones",
+      "title": "Lo que dicen los alumnos",
+      "items": [
+        {
+          "text": "Aquí irá el comentario de un alumno o alumna del taller.",
+          "name": "Nombre"
+        },
+        {
+          "text": "Aquí irá otro comentario.",
+          "name": "Nombre"
+        }
+      ]
+    },
     "includes": {
       "title": "Qué incluye",
       "items": [
@@ -146,26 +143,7 @@
       "generic": "¡Hola! Me gustaría reservar un lugar en el taller de masa madre.",
       "workshop": "¡Hola! Me gustaría reservar un lugar en el taller de masa madre del {date} ({place})."
     },
-    "footer": "Hecho con harina, agua, sal y paciencia",
-    "about": {
-      "eyebrow": "Sobre mí",
-      "title": "Hola, soy [tu nombre]",
-      "text": "Aquí cuentas tu historia: cómo empezaste con la masa madre, qué te apasiona del pan y por qué te gusta compartirlo.\n\nHornear en casa cambió mi forma de cocinar. Quiero que tú también salgas del taller con confianza y con ganas de volver a amasar."
-    },
-    "testimonials": {
-      "eyebrow": "Opiniones",
-      "title": "Lo que dicen los alumnos",
-      "items": [
-        {
-          "text": "Aquí irá el comentario de un alumno o alumna del taller.",
-          "name": "Nombre"
-        },
-        {
-          "text": "Aquí irá otro comentario.",
-          "name": "Nombre"
-        }
-      ]
-    }
+    "footer": "Hecho con harina, agua, sal y paciencia"
   },
   "en": {
     "seo_title": "Sourdough bread workshop · 3 hours",
@@ -226,6 +204,25 @@
         }
       ]
     },
+    "about": {
+      "eyebrow": "About me",
+      "title": "Hi, I’m [your name]",
+      "text": "Tell your story here: how you got started with sourdough, what you love about bread and why you enjoy sharing it.\n\nBaking at home changed the way I cook. I want you to leave the workshop confident and eager to knead again."
+    },
+    "testimonials": {
+      "eyebrow": "Feedback",
+      "title": "What students say",
+      "items": [
+        {
+          "text": "A comment from a workshop student will go here.",
+          "name": "Name"
+        },
+        {
+          "text": "Another comment will go here.",
+          "name": "Name"
+        }
+      ]
+    },
     "includes": {
       "title": "What’s included",
       "items": [
@@ -278,25 +275,6 @@
       "generic": "Hi! I’d like to book a spot at the sourdough workshop.",
       "workshop": "Hi! I’d like to book a spot at the sourdough workshop on {date} ({place})."
     },
-    "footer": "Made with flour, water, salt and patience",
-    "about": {
-      "eyebrow": "About me",
-      "title": "Hi, I’m [your name]",
-      "text": "Tell your story here: how you got started with sourdough, what you love about bread and why you enjoy sharing it.\n\nBaking at home changed the way I cook. I want you to leave the workshop confident and eager to knead again."
-    },
-    "testimonials": {
-      "eyebrow": "Feedback",
-      "title": "What students say",
-      "items": [
-        {
-          "text": "A comment from a workshop student will go here.",
-          "name": "Name"
-        },
-        {
-          "text": "Another comment will go here.",
-          "name": "Name"
-        }
-      ]
-    }
+    "footer": "Made with flour, water, salt and patience"
   }
 }
