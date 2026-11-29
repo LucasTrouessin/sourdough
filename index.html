@@ -87,7 +87,8 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const paras=s=>String(s||'').split(/\n\s*\n/).map(p=>`<p>${esc(p)}</p>`).join('');
 const score='<svg class="score" viewBox="0 0 90 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M2 14C22 2 48 2 88 12"/><path d="M26 6l6 8M42 4l6 9M58 5l6 8" opacity=".6"/></svg>';
-const fig=(src,alt)=>`<figure class="ph ${src?'':'empty'}">${src?`<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()">`:''}</figure>`;
+const u=s=>String(s||'').trim().replace(/^\/+/,'');
+const fig=(src,alt)=>(src=u(src),`<figure class="ph ${src?'':'empty'}">${src?`<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()">`:''}</figure>`);
 let C,lang='es';
 const wa=m=>`https://wa.me/${String(C.site.whatsapp).replace(/\D/g,'')}?text=${encodeURIComponent(m)}`;
 const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
@@ -124,7 +125,7 @@ function render(){
   <section class="alt"><div class="wrap"><div class="cols">
     <div><h2 style="font-size:2rem">${esc(t.includes.title)}</h2><ul>${t.includes.items.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
     <div><h2 style="font-size:2rem">${esc(t.bring.title)}</h2><ul>${t.bring.items.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>
-    ${(I.gallery||[]).length?`<div class="gal">${I.gallery.map(g=>`<img src="${esc(g)}" alt="" loading="lazy" onerror="this.remove()">`).join('')}</div>`:''}</div></section>
+    ${(I.gallery||[]).length?`<div class="gal">${I.gallery.filter(Boolean).map(g=>`<img src="${esc(u(g))}" alt="" loading="lazy" onerror="this.remove()">`).join('')}</div>`:''}</div></section>
   <section><div class="wrap about">${fig(I.about,t.about.title)}<div><div class="eyebrow">${esc(t.about.eyebrow)}</div><h2>${esc(t.about.title)}</h2>${score}${paras(t.about.text)}</div></div></section>
   ${((t.testimonials||{}).items||[]).length?`<section class="alt"><div class="wrap"><div class="narrow"><div class="eyebrow">${esc(t.testimonials.eyebrow)}</div><h2>${esc(t.testimonials.title)}</h2>${score}</div><div class="quotes">${t.testimonials.items.map(q=>`<blockquote><p>“${esc(q.text)}”</p><cite>${esc(q.name)}</cite></blockquote>`).join('')}</div></div></section>`:''}
   <section id="fechas"><div class="wrap"><div class="narrow" style="margin-bottom:2.5rem"><div class="eyebrow">${esc(t.workshops.eyebrow)}</div><h2>${esc(t.workshops.title)}</h2>${score}<p class="muted">${esc(t.workshops.intro)}</p></div>${ws}</div></section>
