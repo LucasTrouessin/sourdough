@@ -1,70 +1,316 @@
 {
-  "site": { "whatsapp": "5215500000000", "instagram": "" },
-  "images": { "hero": "images/hero.jpg", "stages": ["images/etapa1.jpg", "images/etapa2.jpg", "images/etapa3.jpg"], "gallery": [] },
+  "site": {
+    "whatsapp": "0033688009911"
+  },
+  "images": {
+    "hero": "/images/hero.jpg",
+    "stages": [
+      "/images/etapa1.jpg",
+      "/images/etapa2.jpg",
+      "/images/etapa3.jpg"
+    ]
+  },
   "workshops": [
-    { "date": "2027-01-17", "time": "10:00 – 13:00", "place": "Ciudad de México · Roma Norte", "map_url": "", "spots": "6", "price": "$1,200 MXN", "note_es": "Incluye pan y masa madre para llevar.", "note_en": "Includes a loaf and starter to take home." },
-    { "date": "2027-02-07", "time": "10:00 – 13:00", "place": "Ciudad de México · Coyoacán", "map_url": "", "spots": "6", "price": "$1,200 MXN", "note_es": "", "note_en": "" }
+    {
+      "date": "2027-02-07",
+      "time": "10:00 – 13:00",
+      "place": "Antigua · Guatemala",
+      "spots": "6",
+      "price": "$1,200 MXN"
+    }
   ],
   "es": {
     "seo_title": "Taller de pan de masa madre · 3 horas",
     "brand": "Taller de masa madre",
     "nav_cta": "Reservar",
-    "hero": { "eyebrow": "Taller práctico · 3 horas", "title": "Aprende a hacer pan de masa madre en tu casa", "subtitle": "De la masa madre al pan recién horneado: todo el proceso, paso a paso, para que puedas repetirlo en tu cocina.", "cta": "Ver próximas fechas", "facts": ["3 horas", "Grupo reducido", "Te llevas tu pan y tu masa madre"] },
-    "intro": { "eyebrow": "El taller", "title": "Entender el pan, no solo seguir una receta", "text": "Hacer pan con masa madre no es complicado, pero sí requiere observar. En tres horas pasamos por todo el proceso: alimentamos el cultivo, mezclamos, amasamos, leemos la masa, damos forma y horneamos.\n\nHay teoría, pero sobre todo hay manos en la masa. Saldrás con las bases para hornear con confianza en tu propio horno, y con un pan que tú mismo hiciste." },
-    "stages": { "eyebrow": "El recorrido", "title": "Tres grandes etapas", "lead": "Un buen pan se construye en tres momentos. Los recorremos juntos, uno a uno.",
+    "hero": {
+      "eyebrow": "Taller práctico · 3 horas",
+      "title": "Aprende a hacer pan de masa madre en tu casa",
+      "subtitle": "De la masa madre al pan recién horneado: todo el proceso, paso a paso, para que puedas repetirlo en tu cocina.",
+      "cta": "Ver próximas fechas",
+      "facts": [
+        "3 horas",
+        "Grupo reducido",
+        "Te llevas tu pan y tu masa madre"
+      ]
+    },
+    "intro": {
+      "eyebrow": "El taller",
+      "title": "Entender el pan, no solo seguir una receta",
+      "text": "Hacer pan con masa madre no es complicado, pero sí requiere observar. En tres horas pasamos por todo el proceso: alimentamos el cultivo, mezclamos, amasamos, leemos la masa, damos forma y horneamos.\n\nHay teoría, pero sobre todo hay manos en la masa. Saldrás con las bases para hornear con confianza en tu propio horno, y con un pan que tú mismo hiciste."
+    },
+    "stages": {
+      "eyebrow": "El recorrido",
+      "title": "Tres grandes etapas",
+      "lead": "Un buen pan se construye en tres momentos. Los recorremos juntos, uno a uno.",
       "items": [
-        { "title": "Una masa madre activa", "lead": "Todo empieza aquí: sin un buen cultivo no hay buen pan.", "text": "Aprenderás a alimentar tu masa madre, a elegir la proporción y la temperatura adecuadas y, sobre todo, a reconocer el momento exacto en que está lista.\n\nLa miramos, la olemos y la tocamos: una masa madre en su punto es burbujeante, huele a fruta y yogur, y ha duplicado su volumen.", "points": ["Proporciones de refresco (1:5:5, 1:2:2…)", "Señales de una masa madre madura", "Cómo cuidarla y conservarla en casa"] },
-        { "title": "Amasado y fuerza", "lead": "Aquí la masa gana carácter y estructura.", "text": "Mezclamos, dejamos reposar (autólisis), amasamos y hacemos los plegados. Verás cómo se forma el gluten y por qué la hidratación lo cambia todo.\n\nTambién hay teoría de fermentación: temperatura, tiempo y volumen. Aprenderás a leer la masa con las manos y los ojos, no con el reloj.", "points": ["Mezclado, autólisis y amasado", "Plegados y desarrollo de fuerza", "Leer la masa: tacto, volumen, burbujas", "Formado y fermentación en frío"] },
-        { "title": "Horneado", "lead": "El momento más esperado.", "text": "Horneamos como se hace en casa, sin equipo profesional. Te mostramos cómo generar vapor, qué temperatura usar y cómo cortar la masa para obtener la greña (grigne) y un buen desarrollo.\n\nAl final, lo mejor: probamos el pan juntos, con buena mantequilla y aceite de oliva.", "points": ["Horno casero: precalentado, olla de hierro o charola", "Vapor y temperatura", "Corte y greña (grigne)", "Degustación"] }
-      ] },
-    "agenda": { "eyebrow": "Programa", "title": "Cómo se reparten las 3 horas", "items": [
-      { "time": "0:00", "title": "Bienvenida y teoría de la masa madre" },
-      { "time": "0:20", "title": "Alimentamos la masa madre" },
-      { "time": "0:40", "title": "Mezclado y amasado" },
-      { "time": "1:20", "title": "Plegados, fermentación y lectura de la masa" },
-      { "time": "1:50", "title": "Formado" },
-      { "time": "2:15", "title": "Horneado, greña y trucos para tu horno" },
-      { "time": "2:40", "title": "Degustación y preguntas" } ] },
-    "includes": { "title": "Qué incluye", "items": ["Todo el material e ingredientes", "Tu propia masa madre para llevar", "El pan que hiciste", "Una guía con la receta y el paso a paso"] },
-    "bring": { "title": "Qué traer", "items": ["Ganas de ensuciarte las manos", "Un frasco con tapa para tu masa madre", "Una bolsa o caja para tu pan", "Libreta para tus notas (opcional)"] },
-    "workshops": { "eyebrow": "Fechas", "title": "Próximos talleres", "intro": "Los grupos son pequeños para que podamos trabajar con calma. Reserva por WhatsApp y te confirmo tu lugar.", "spots": "lugares", "book": "Reservar", "empty": "Pronto habrá nuevas fechas. Escríbeme por WhatsApp y te aviso." },
-    "faq": { "title": "Preguntas frecuentes", "items": [
-      { "q": "¿Necesito experiencia previa?", "a": "No. El taller es para principiantes y también para quienes ya lo intentaron y quieren entender por qué a veces no sale." },
-      { "q": "¿Necesito un horno especial?", "a": "No. Todo lo que veremos funciona en un horno doméstico común." },
-      { "q": "¿Se puede venir con restricciones alimentarias?", "a": "El pan se hace con harina de trigo. Escríbeme antes si tienes alergias o dudas." } ] },
-    "final": { "title": "¿Hacemos pan juntos?", "text": "Escríbeme por WhatsApp y reservamos tu lugar.", "cta": "Reservar por WhatsApp" },
-    "whatsapp": { "generic": "¡Hola! Me gustaría reservar un lugar en el taller de masa madre.", "workshop": "¡Hola! Me gustaría reservar un lugar en el taller de masa madre del {date} ({place})." },
+        {
+          "title": "Una masa madre activa",
+          "lead": "Todo empieza aquí: sin un buen cultivo no hay buen pan.",
+          "text": "Aprenderás a alimentar tu masa madre, a elegir la proporción y la temperatura adecuadas y, sobre todo, a reconocer el momento exacto en que está lista.\n\nLa miramos, la olemos y la tocamos: una masa madre en su punto es burbujeante, huele a fruta y yogur, y ha duplicado su volumen.",
+          "points": [
+            "Proporciones de refresco (1:5:5, 1:2:2…)",
+            "Señales de una masa madre madura",
+            "Cómo cuidarla y conservarla en casa"
+          ]
+        },
+        {
+          "title": "Amasado y fuerza",
+          "lead": "Aquí la masa gana carácter y estructura.",
+          "text": "Mezclamos, dejamos reposar (autólisis), amasamos y hacemos los plegados. Verás cómo se forma el gluten y por qué la hidratación lo cambia todo.\n\nTambién hay teoría de fermentación: temperatura, tiempo y volumen. Aprenderás a leer la masa con las manos y los ojos, no con el reloj.",
+          "points": [
+            "Mezclado, autólisis y amasado",
+            "Plegados y desarrollo de fuerza",
+            "Leer la masa: tacto, volumen, burbujas",
+            "Formado y fermentación en frío"
+          ]
+        },
+        {
+          "title": "Horneado",
+          "lead": "El momento más esperado.",
+          "text": "Horneamos como se hace en casa, sin equipo profesional. Te mostramos cómo generar vapor, qué temperatura usar y cómo cortar la masa para obtener la greña (grigne) y un buen desarrollo.\n\nAl final, lo mejor: probamos el pan juntos, con buena mantequilla y aceite de oliva.",
+          "points": [
+            "Horno casero: precalentado, olla de hierro o charola",
+            "Vapor y temperatura",
+            "Corte y greña (grigne)",
+            "Degustación"
+          ]
+        }
+      ]
+    },
+    "agenda": {
+      "eyebrow": "Programa",
+      "title": "Cómo se reparten las 3 horas",
+      "items": [
+        {
+          "time": "0:00",
+          "title": "Bienvenida y teoría de la masa madre"
+        },
+        {
+          "time": "0:20",
+          "title": "Alimentamos la masa madre"
+        },
+        {
+          "time": "0:40",
+          "title": "Mezclado y amasado"
+        },
+        {
+          "time": "1:20",
+          "title": "Plegados, fermentación y lectura de la masa"
+        },
+        {
+          "time": "1:50",
+          "title": "Formado"
+        },
+        {
+          "time": "2:15",
+          "title": "Horneado, greña y trucos para tu horno"
+        },
+        {
+          "time": "2:40",
+          "title": "Degustación y preguntas"
+        }
+      ]
+    },
+    "includes": {
+      "title": "Qué incluye",
+      "items": [
+        "Todo el material e ingredientes",
+        "Tu propia masa madre para llevar",
+        "El pan que hiciste",
+        "Una guía con la receta y el paso a paso"
+      ]
+    },
+    "bring": {
+      "title": "Qué traer",
+      "items": [
+        "Ganas de ensuciarte las manos",
+        "Un frasco con tapa para tu masa madre",
+        "Una bolsa o caja para tu pan",
+        "Libreta para tus notas (opcional)"
+      ]
+    },
+    "workshops": {
+      "eyebrow": "Fechas",
+      "title": "Próximos talleres",
+      "intro": "Los grupos son pequeños para que podamos trabajar con calma. Reserva por WhatsApp y te confirmo tu lugar.",
+      "spots": "lugares",
+      "book": "Reservar",
+      "empty": "Pronto habrá nuevas fechas. Escríbeme por WhatsApp y te aviso."
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "items": [
+        {
+          "q": "¿Necesito experiencia previa?",
+          "a": "No. El taller es para principiantes y también para quienes ya lo intentaron y quieren entender por qué a veces no sale."
+        },
+        {
+          "q": "¿Necesito un horno especial?",
+          "a": "No. Todo lo que veremos funciona en un horno doméstico común."
+        },
+        {
+          "q": "¿Se puede venir con restricciones alimentarias?",
+          "a": "El pan se hace con harina de trigo. Escríbeme antes si tienes alergias o dudas."
+        }
+      ]
+    },
+    "final": {
+      "title": "¿Hacemos pan juntos?",
+      "text": "Escríbeme por WhatsApp y reservamos tu lugar.",
+      "cta": "Reservar por WhatsApp"
+    },
+    "whatsapp": {
+      "generic": "¡Hola! Me gustaría reservar un lugar en el taller de masa madre.",
+      "workshop": "¡Hola! Me gustaría reservar un lugar en el taller de masa madre del {date} ({place})."
+    },
     "footer": "Hecho con harina, agua, sal y paciencia"
   },
   "en": {
     "seo_title": "Sourdough bread workshop · 3 hours",
     "brand": "Sourdough workshop",
     "nav_cta": "Book",
-    "hero": { "eyebrow": "Hands-on workshop · 3 hours", "title": "Learn to bake sourdough bread at home", "subtitle": "From starter to fresh-baked loaf: the whole process, step by step, so you can repeat it in your own kitchen.", "cta": "See upcoming dates", "facts": ["3 hours", "Small group", "Take home your bread and starter"] },
-    "intro": { "eyebrow": "The workshop", "title": "Understand bread, don’t just follow a recipe", "text": "Baking with sourdough isn’t complicated, but it asks you to observe. In three hours we go through the whole process: feeding the starter, mixing, kneading, reading the dough, shaping and baking.\n\nThere’s some theory, but mostly there are hands in the dough. You’ll leave with the basics to bake confidently in your own oven, and a loaf you made yourself." },
-    "stages": { "eyebrow": "The journey", "title": "Three main stages", "lead": "A good loaf is built in three moments. We go through them together, one by one.",
+    "hero": {
+      "eyebrow": "Hands-on workshop · 3 hours",
+      "title": "Learn to bake sourdough bread at home",
+      "subtitle": "From starter to fresh-baked loaf: the whole process, step by step, so you can repeat it in your own kitchen.",
+      "cta": "See upcoming dates",
+      "facts": [
+        "3 hours",
+        "Small group",
+        "Take home your bread and starter"
+      ]
+    },
+    "intro": {
+      "eyebrow": "The workshop",
+      "title": "Understand bread, don’t just follow a recipe",
+      "text": "Baking with sourdough isn’t complicated, but it asks you to observe. In three hours we go through the whole process: feeding the starter, mixing, kneading, reading the dough, shaping and baking.\n\nThere’s some theory, but mostly there are hands in the dough. You’ll leave with the basics to bake confidently in your own oven, and a loaf you made yourself."
+    },
+    "stages": {
+      "eyebrow": "The journey",
+      "title": "Three main stages",
+      "lead": "A good loaf is built in three moments. We go through them together, one by one.",
       "items": [
-        { "title": "An active starter", "lead": "It all begins here: no good starter, no good bread.", "text": "You’ll learn to feed your starter, choose the right ratio and temperature and, above all, recognize the exact moment it’s ready.\n\nWe look at it, smell it and touch it: a starter at its peak is bubbly, smells of fruit and yogurt, and has doubled in volume.", "points": ["Feeding ratios (1:5:5, 1:2:2…)", "Signs of a mature starter", "How to keep and care for it at home"] },
-        { "title": "Kneading and strength", "lead": "Here the dough gains character and structure.", "text": "We mix, rest (autolyse), knead and do the folds. You’ll see how gluten forms and why hydration changes everything.\n\nThere’s also fermentation theory: temperature, time and volume. You’ll learn to read dough with your hands and eyes, not the clock.", "points": ["Mixing, autolyse and kneading", "Folds and building strength", "Reading the dough: feel, volume, bubbles", "Shaping and cold fermentation"] },
-        { "title": "Baking", "lead": "The moment everyone’s waiting for.", "text": "We bake the way you do at home, no professional equipment. We’ll show you how to create steam, which temperature to use and how to score the dough for a beautiful grigne and good oven spring.\n\nAnd at the end, the best part: we taste the bread together, with good butter and olive oil.", "points": ["Home oven: preheating, Dutch oven or tray", "Steam and temperature", "Scoring and grigne", "Tasting"] }
-      ] },
-    "agenda": { "eyebrow": "Schedule", "title": "How the 3 hours unfold", "items": [
-      { "time": "0:00", "title": "Welcome and sourdough theory" },
-      { "time": "0:20", "title": "Feeding the starter" },
-      { "time": "0:40", "title": "Mixing and kneading" },
-      { "time": "1:20", "title": "Folds, fermentation and reading the dough" },
-      { "time": "1:50", "title": "Shaping" },
-      { "time": "2:15", "title": "Baking, scoring and tips for your oven" },
-      { "time": "2:40", "title": "Tasting and questions" } ] },
-    "includes": { "title": "What’s included", "items": ["All materials and ingredients", "Your own starter to take home", "The loaf you made", "A guide with the recipe and steps"] },
-    "bring": { "title": "What to bring", "items": ["Willingness to get your hands messy", "A jar with a lid for your starter", "A bag or box for your bread", "A notebook (optional)"] },
-    "workshops": { "eyebrow": "Dates", "title": "Upcoming workshops", "intro": "Groups are small so we can work calmly. Book via WhatsApp and I’ll confirm your spot.", "spots": "spots", "book": "Book", "empty": "New dates coming soon. Message me on WhatsApp and I’ll let you know." },
-    "faq": { "title": "Frequently asked questions", "items": [
-      { "q": "Do I need previous experience?", "a": "No. The workshop is for beginners, and also for those who already tried and want to understand why it sometimes fails." },
-      { "q": "Do I need a special oven?", "a": "No. Everything we’ll see works in an ordinary home oven." },
-      { "q": "Can I join with dietary restrictions?", "a": "The bread is made with wheat flour. Message me beforehand if you have allergies or questions." } ] },
-    "final": { "title": "Shall we bake together?", "text": "Message me on WhatsApp and we’ll reserve your spot.", "cta": "Book on WhatsApp" },
-    "whatsapp": { "generic": "Hi! I’d like to book a spot at the sourdough workshop.", "workshop": "Hi! I’d like to book a spot at the sourdough workshop on {date} ({place})." },
+        {
+          "title": "An active starter",
+          "lead": "It all begins here: no good starter, no good bread.",
+          "text": "You’ll learn to feed your starter, choose the right ratio and temperature and, above all, recognize the exact moment it’s ready.\n\nWe look at it, smell it and touch it: a starter at its peak is bubbly, smells of fruit and yogurt, and has doubled in volume.",
+          "points": [
+            "Feeding ratios (1:5:5, 1:2:2…)",
+            "Signs of a mature starter",
+            "How to keep and care for it at home"
+          ]
+        },
+        {
+          "title": "Kneading and strength",
+          "lead": "Here the dough gains character and structure.",
+          "text": "We mix, rest (autolyse), knead and do the folds. You’ll see how gluten forms and why hydration changes everything.\n\nThere’s also fermentation theory: temperature, time and volume. You’ll learn to read dough with your hands and eyes, not the clock.",
+          "points": [
+            "Mixing, autolyse and kneading",
+            "Folds and building strength",
+            "Reading the dough: feel, volume, bubbles",
+            "Shaping and cold fermentation"
+          ]
+        },
+        {
+          "title": "Baking",
+          "lead": "The moment everyone’s waiting for.",
+          "text": "We bake the way you do at home, no professional equipment. We’ll show you how to create steam, which temperature to use and how to score the dough for a beautiful grigne and good oven spring.\n\nAnd at the end, the best part: we taste the bread together, with good butter and olive oil.",
+          "points": [
+            "Home oven: preheating, Dutch oven or tray",
+            "Steam and temperature",
+            "Scoring and grigne",
+            "Tasting"
+          ]
+        }
+      ]
+    },
+    "agenda": {
+      "eyebrow": "Schedule",
+      "title": "How the 3 hours unfold",
+      "items": [
+        {
+          "time": "0:00",
+          "title": "Welcome and sourdough theory"
+        },
+        {
+          "time": "0:20",
+          "title": "Feeding the starter"
+        },
+        {
+          "time": "0:40",
+          "title": "Mixing and kneading"
+        },
+        {
+          "time": "1:20",
+          "title": "Folds, fermentation and reading the dough"
+        },
+        {
+          "time": "1:50",
+          "title": "Shaping"
+        },
+        {
+          "time": "2:15",
+          "title": "Baking, scoring and tips for your oven"
+        },
+        {
+          "time": "2:40",
+          "title": "Tasting and questions"
+        }
+      ]
+    },
+    "includes": {
+      "title": "What’s included",
+      "items": [
+        "All materials and ingredients",
+        "Your own starter to take home",
+        "The loaf you made",
+        "A guide with the recipe and steps"
+      ]
+    },
+    "bring": {
+      "title": "What to bring",
+      "items": [
+        "Willingness to get your hands messy",
+        "A jar with a lid for your starter",
+        "A bag or box for your bread",
+        "A notebook (optional)"
+      ]
+    },
+    "workshops": {
+      "eyebrow": "Dates",
+      "title": "Upcoming workshops",
+      "intro": "Groups are small so we can work calmly. Book via WhatsApp and I’ll confirm your spot.",
+      "spots": "spots",
+      "book": "Book",
+      "empty": "New dates coming soon. Message me on WhatsApp and I’ll let you know."
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Do I need previous experience?",
+          "a": "No. The workshop is for beginners, and also for those who already tried and want to understand why it sometimes fails."
+        },
+        {
+          "q": "Do I need a special oven?",
+          "a": "No. Everything we’ll see works in an ordinary home oven."
+        },
+        {
+          "q": "Can I join with dietary restrictions?",
+          "a": "The bread is made with wheat flour. Message me beforehand if you have allergies or questions."
+        }
+      ]
+    },
+    "final": {
+      "title": "Shall we bake together?",
+      "text": "Message me on WhatsApp and we’ll reserve your spot.",
+      "cta": "Book on WhatsApp"
+    },
+    "whatsapp": {
+      "generic": "Hi! I’d like to book a spot at the sourdough workshop.",
+      "workshop": "Hi! I’d like to book a spot at the sourdough workshop on {date} ({place})."
+    },
     "footer": "Made with flour, water, salt and patience"
   }
 }
