@@ -2,6 +2,14 @@
   "site": {
     "whatsapp": "33688009911"
   },
+  "images": {
+    "hero": "/images/_MG_7025.jpg",
+    "stages": [
+      "/images/_MG_7027.jpg",
+      "/images/_MG_7030.jpg",
+      "/images/_MG_7123.jpg"
+    ]
+  },
   "workshops": [
     {
       "date": "2026-12-17",
